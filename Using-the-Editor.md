@@ -21,7 +21,6 @@ Default Keybinding: [W]
 
 ####Rotating Objects 
 You can rotate around the object by clicking the blue arrow and dragging your mouse into the direction you want the object to face or clicking and dragging the blue ring around the object.  
-  
 <br><br/>
 Default Keybinding: [E]  
   
@@ -31,6 +30,5 @@ Default Keybinding: [E]
 
 ####Scaling Objects 
 You can scale the object by dragging one or two of the lines (if one line is dragged, the object will scale on that axis, if both are selected it scales in both directions).  
-  
 <br><br/>
 Default Keybinding: [R]
